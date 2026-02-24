@@ -5,7 +5,7 @@ permalink: /teaching/instrumentation/
 ---
 
 ## Notes
-- [Bridges + conditioning (PDF)](/assets/teaching/instrumentation/notes/bridges.pdf)
+- [Introduction + RTD (PDF)](/assets/teaching/instrumentation/notes/01_introduccion_RTD.pdf)
 
 ## Past exams
-- [Midterm 2025 (PDF)](/assets/teaching/instrumentation/exams/midterm-2025.pdf)
+- [Midterm 2025 (PDF)](/assets/teaching/instrumentation/exams/ejercicios_resueltos.pdf)
