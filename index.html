@@ -2,7 +2,7 @@
 title: Michelle Viscaino
 redirect_from: [/about-me/, /contact/]
 ---
-<section class="hero">
+<section class="band hero">
   <div class="say">
     <h1>Artificial intelligence that helps people see and decide</h1>
     <p>I am Michelle Viscaino, Assistant Professor at <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a> in Quito, Ecuador. I work on AI for healthcare, agriculture and robotics.</p>
@@ -16,7 +16,7 @@ redirect_from: [/about-me/, /contact/]
   <ul class="topics">
     {%- for t in site.data.research %}
     <li>
-      <a href="research/#{{ t.topic }}">{% include scope.html topic=t.topic %}<b>{{ t.title }}</b></a>
+      <a href="research/#{{ t.topic }}"><b>{{ t.title }}</b></a>
       <span>{{ t.short }}</span>
     </li>
     {%- endfor %}

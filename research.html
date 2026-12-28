@@ -8,9 +8,8 @@ description: Research areas and projects of Michelle Viscaino in medical AI, pre
 <div class="band areas">
 {%- for t in site.data.research %}
   <section id="{{ t.topic }}">
-    {% include scope.html topic=t.topic %}
+    <h2>{{ t.title }}</h2>
     <div>
-      <h2>{{ t.title }}</h2>
       <p>{{ t.text }}</p>
       {%- assign ps = site.data.publications | where: "topic", t.topic %}
       {%- if ps.size > 0 %}
