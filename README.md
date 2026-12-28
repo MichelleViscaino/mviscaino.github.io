@@ -10,6 +10,7 @@ Página web académica, hecha con Jekyll y GitHub Pages. Cada cambio en `main` s
 | Publicaciones | `_data/publications.yml` |
 | Áreas de investigación | `_data/research.yml` |
 | Proyectos | `_data/projects.yml` |
+| Estudiantes | `_data/students.yml` |
 | Premios | `_data/awards.yml` |
 | Texto de inicio y biografía | `index.html` |
 | Cursos y material de clases | `_data/courses.yml` y los PDF en `assets/teaching/` |

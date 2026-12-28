@@ -1,0 +1,14 @@
+# Groups appear in this order; a group without people is not shown.
+# "note" is optional, for example: co-advised with J. Pérez.
+- group: Undergraduate thesis students
+  people:
+    - name: Pablo Vargas Espinoza
+      degree: B.S. in Robotics and Automation Engineering, 2023
+      place: Universidad Andrés Bello, Chile
+      topic: Analysis of Deep Learning Techniques in Middle Ear Image Classification
+      note: co-supervised
+    - name: Matías Contreras Mena
+      degree: B.S. in Electronic Engineering, 2021
+      place: Universidad Técnica Federico Santa María, Chile
+      topic: Development of training software for the otorhinolaryngology specialty
+      note: co-supervised

@@ -96,6 +96,9 @@ a:hover { text-decoration-thickness: 2px; }
 .rows li > span { color: var(--coral); font-weight: 600; }
 .rows p { margin: 4px 0 0; font-size: 16px; line-height: 1.5; max-width: none; }
 
+.people li { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.people h3 { font-size: 21px; }
+
 .courses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; margin-bottom: 40px; }
 .courses li { border-top: 3px solid var(--green); padding-top: 14px; }
 .courses p { margin: 4px 0 0; color: var(--soft); font-size: 16px; }
@@ -117,7 +120,7 @@ a:hover { text-decoration-thickness: 2px; }
   .say { padding: 32px 20px 44px; }
   .areas section { grid-template-columns: minmax(0, 1fr); }
   .areas .scope { width: 150px; }
-  .news.wide li, .rows li, .year, .courses { grid-template-columns: minmax(0, 1fr); }
+  .news.wide li, .rows li, .people li, .year, .courses { grid-template-columns: minmax(0, 1fr); }
   .top nav { gap: 0 18px; }
   .top nav a { padding: 7px 0; }
   .courses { gap: 24px; }
