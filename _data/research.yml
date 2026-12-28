@@ -41,12 +41,11 @@
     Computer vision and sensing for the field: detecting apples that are partly hidden by leaves, and
     comparing tracking-by-detection algorithms to estimate the production of an orchard.
 - topic: robotics
-  text_es: "Desde la estabilización de un péndulo invertido de dos ruedas hasta la asistencia al conductor y los robots de servicio autónomos. Hoy me interesan la percepción, el diseño inspirado en origami y la IA para manipuladores aéreos."
+  text_es: "Desde la estabilización de un péndulo invertido de dos ruedas hasta la asistencia al conductor y los robots de servicio autónomos. También colaboré en un proyecto de IA para manipuladores aéreos."
   title: Robotics and control
   title_es: "Robótica y control"
-  short: Perception, control and origami-inspired design for robots that work around people.
-  short_es: "Percepción, control y diseño inspirado en origami para robots que trabajan cerca de las personas."
+  short: Perception and control, from self-balancing robots to driver assistance and aerial manipulators.
+  short_es: "Percepción y control, desde robots que se equilibran solos hasta asistencia al conductor y manipuladores aéreos."
   text: >-
     From stabilising a two-wheeled inverted pendulum to driver assistance and autonomous service
-    robots. Current interests include perception, origami-inspired design and AI
-    for aerial manipulators.
+    robots. I also collaborated on a project on AI for aerial manipulators.
