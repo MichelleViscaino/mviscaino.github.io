@@ -1,0 +1,57 @@
+---
+title: Michelle Viscaino
+redirect_from: [/about-me/, /contact/]
+---
+<section class="hero">
+  <div class="say">
+    <h1>Artificial intelligence that helps people see and decide</h1>
+    <p>I am Michelle Viscaino, Assistant Professor at <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a> in Quito, Ecuador. I work on AI for healthcare, agriculture and robotics.</p>
+    <p class="acts"><a class="btn" href="research/">See my research</a> <a class="btn line" href="#contact">Get in touch</a></p>
+  </div>
+  <img src="assets/img/michelle-viscaino.jpg" alt="Portrait of Michelle Viscaino">
+</section>
+
+<section class="band">
+  <h2>Research</h2>
+  <ul class="topics">
+    {%- for t in site.data.research %}
+    <li>
+      <a href="research/#{{ t.topic }}">{% include scope.html topic=t.topic %}<b>{{ t.title }}</b></a>
+      <span>{{ t.short }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="band tint about">
+  <div>
+    <h2>About me</h2>
+    <p>I’m passionate about creating cutting-edge technology for medical applications. My journey began with an engineering degree in electronics and control at <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a> in Quito, and continued with a PhD in electronic engineering at <a href="https://usm.cl/">Universidad Técnica Federico Santa María</a> in Valparaíso, Chile.</p>
+    <p>Along the way I discovered my true love: applying artificial intelligence to solve medical challenges. As a postdoctoral researcher at the <a href="https://datalab.ucdavis.edu/team/">University of California, Davis</a>, I used deep learning and generative AI to make digital subtraction angiography easier to interpret in liver cancer care.</p>
+    <p>I am now back at Escuela Politécnica Nacional as a tenured Assistant Professor in the Department of Automation and Industrial Control, and advisor of its Women in Engineering student branch. I also co-founded Simbiotica, a health technology startup in Chile, and led its technology until 2024.</p>
+  </div>
+  <dl class="path">
+    <div><dt>2025 to now</dt><dd>Tenured Assistant Professor<span>Escuela Politécnica Nacional, Ecuador</span></dd></div>
+    <div><dt>2024 to 2025</dt><dd>Postdoctoral researcher<span>University of California, Davis, USA</span></dd></div>
+    <div><dt>2018 to 2023</dt><dd>PhD, Electronic Engineering<span>Universidad Técnica Federico Santa María, Chile</span></dd></div>
+    <div><dt>2011 to 2016</dt><dd>Electronics and Control Engineering<span>Escuela Politécnica Nacional, Ecuador</span></dd></div>
+  </dl>
+</section>
+
+<section class="band two">
+  <div>
+    <h2>Selected publications</h2>
+    <ul class="papers">
+      {%- assign featured = site.data.publications | where: "featured", true %}
+      {%- for p in featured %}{% include paper.html paper=p year=true %}{% endfor %}
+    </ul>
+    <p><a class="more" href="publications/">All publications</a></p>
+  </div>
+  <div>
+    <h2>News</h2>
+    <ul class="news">
+      {%- for n in site.data.news limit: 4 %}{% include news-item.html item=n %}{% endfor %}
+    </ul>
+    <p><a class="more" href="news/">All news</a></p>
+  </div>
+</section>

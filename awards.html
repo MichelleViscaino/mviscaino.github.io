@@ -1,0 +1,22 @@
+---
+title: Awards and service
+permalink: /awards/
+redirect_from: /awards-honors/
+description: Awards, honors and professional service of Michelle Viscaino.
+---
+<div class="band">
+  <h2>Awards and honors</h2>
+  <ul class="rows">
+    {%- for a in site.data.awards %}
+    <li><span>{{ a.year }}</span><div><h3>{{ a.title }}</h3><p>{{ a.text }}</p></div></li>
+    {%- endfor %}
+  </ul>
+</div>
+<div class="band tint">
+  <h2>Service</h2>
+  <ul class="rows">
+    <li><span>Reviewer</span><p>Scientific Reports, PLOS ONE, Artificial Intelligence Review, BMC Medical Informatics and Decision Making, BioMedical Engineering OnLine, Computers and Electronics in Agriculture, Smart Agricultural Technology.</p></li>
+    <li><span>Member</span><p>IEEE, IEEE Engineering in Medicine and Biology Society, IEEE Robotics and Automation Society, IEEE Women in Engineering.</p></li>
+    <li><span>Advisor</span><p>Women in Engineering student branch, Escuela Politécnica Nacional, since 2026.</p></li>
+  </ul>
+</div>

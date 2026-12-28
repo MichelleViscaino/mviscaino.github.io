@@ -1,70 +1,36 @@
-##############
-# Site identity
-title: "Michelle Viscaino"
-description: "Personal and academic website"
-url: "https://www.michelleviscaino.com"   # use the exact domain you want as canonical
-baseurl: ""                               # IMPORTANT for custom domain root
+title: Michelle Viscaino
+description: >-
+  Michelle Viscaino, PhD. Assistant Professor at Escuela Politécnica Nacional,
+  Quito. Artificial intelligence for medicine, agriculture and robotics.
+url: "https://www.michelleviscaino.com"
+baseurl: ""
+timezone: America/Guayaquil
+markdown: kramdown
 
-#########################
-# Plugins (GitHub Pages friendly)
+email: michelle.viscaino@epn.edu.ec
+
+# Top menu
+nav:
+  - { title: About, path: "/" }
+  - { title: Research, path: "/research/" }
+  - { title: Publications, path: "/publications/" }
+  - { title: Awards, path: "/awards/" }
+  - { title: Teaching, path: "/teaching/" }
+  - { title: News, path: "/news/" }
+
+profiles:
+  - { title: Google Scholar, url: "https://scholar.google.com/citations?user=bFhj5eQAAAAJ&hl=en" }
+  - { title: ORCID, url: "https://orcid.org/0000-0001-6693-7865" }
+  - { title: Scopus, url: "https://www.scopus.com/authid/detail.uri?authorId=57213833597" }
+  - { title: LinkedIn, url: "https://www.linkedin.com/in/michelle-viscaino/" }
+  - { title: GitHub, url: "https://github.com/MichelleViscaino" }
+
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
-  - jekyll-feed
-
-whitelist:
-  - jekyll-redirect-from
-  - jekyll-sitemap
-  - jekyll-feed
-
-markdown: kramdown
-
-compress_html:
-  clippings: all
-  comments: [""]
-  endings: [html, head, body, li, dt, dd, rt, rp, optgroup, option, colgroup, caption, thead, tbody, tfoot, tr, td, th]
-  profile: false
-  blanklines: false
-  ignore:
-    envs: []
-
-#########################
-# Tags collection (used by jekyllBear)
-collections:
-  my_tags:
-    output: true
-    permalink: /tagged/:slug/
 
 defaults:
-  - scope:
-      path: ""
-      type: my_tags
-    values:
-      layout: tagged
+  - scope: { path: "" }
+    values: { layout: default }
 
-#########################
-# Blog + site behavior
-permalink: /blog/:slug/
-timezone: America/Guayaquil
-future: false
-
-exclude:
-  - README.md
-  - LICENSE.md
-  - vendor
-  - node_modules
-  - Gemfile
-  - Gemfile.lock
-
-#########################
-# jekyllBear navbar (THIS is what the theme reads)
-links:
-  Teaching: /teaching/
-  Research: /research/
-  Publications: /publications/
-  Projects: /projects/
-  News: /news/
-  Contact: /contact/
-
-special_links:
-  Search: /search/
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]

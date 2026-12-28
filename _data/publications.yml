@@ -1,0 +1,109 @@
+# Newest first. type: journal, conference, chapter or patent.
+# topic: ear, heart, imaging, agriculture or robotics (see research.yml).
+# "featured: true" also shows the paper on the home page.
+- title: "Adaptive Sliding Mode Control for FOPDT Systems via Online Gradient Descent Tuning"
+  authors: "Villacrés, J., Viscaino, M., Chávez, D., Camacho, O."
+  venue: "12th International Conference on Control, Decision and Information Technologies (CoDIT 2026), Bari, 892-896"
+  year: 2026
+  type: conference
+  topic: robotics
+- title: "Assessment of instance segmentation methods for amodal apple detection in challenging environments"
+  authors: "Arévalo-Ramírez, T., Villacrés, J., Viscaino, M., Yandún, F., Menéndez, O."
+  venue: "AgEng2024 Congress: Agricultural Engineering challenges in existing and new agroecosystems"
+  year: 2025
+  type: conference
+  topic: agriculture
+  url: "https://www.cabidigitallibrary.org/doi/full/10.5555/20250186480"
+- title: "System and method for assisting with the diagnosis of otolaryngologic diseases from the analysis of images"
+  authors: "Auat Cheein, F., Viscaino, M."
+  venue: "Patent granted in Chile, registration 70,190. U.S. application 18/016,322. PCT/IB2020/056636"
+  year: 2024
+  type: patent
+  topic: ear
+  url: "https://patents.google.com/patent/US20230274528A1/en"
+- title: "Apple orchard production estimation using deep learning strategies: A comparison of tracking-by-detection algorithms"
+  authors: "Villacrés, J., Viscaino, M., Delpiano, J., Vougioukas, S., Auat Cheein, F."
+  venue: "Computers and Electronics in Agriculture, 204, 107513"
+  year: 2023
+  type: journal
+  topic: agriculture
+  url: "https://doi.org/10.1016/j.compag.2022.107513"
+  featured: true
+- title: "Color Dependence Analysis in a CNN-Based Computer-Aided Diagnosis System for Middle and External Ear Diseases"
+  authors: "Viscaino, M., Talamilla, M., Maass, J. C., Henríquez, P., Délano, P. H., Auat Cheein, C., Auat Cheein, F."
+  venue: "Diagnostics, 12(4), 917"
+  year: 2022
+  type: journal
+  topic: ear
+  url: "https://doi.org/10.3390/diagnostics12040917"
+- title: "Inteligencia artificial en otorrinolaringología: estado actual y perspectivas a futuro"
+  authors: "Talamilla, M., Vargas, I., Cisternas, I., Viscaino, M., Auat Cheein, F., Délano, P., Maass, J. C."
+  venue: "Revista de otorrinolaringología y cirugía de cabeza y cuello, 82(2), 244-257"
+  year: 2022
+  type: journal
+  topic: ear
+  url: "https://doi.org/10.4067/S0718-48162022000200244"
+- title: "Autonomous Service Robotics"
+  authors: "Viscaino, M., Romero, J., Auat Cheein, F."
+  venue: "Rapid Roboting: Recent Advances on 3D Printers and Robotics, Springer"
+  year: 2022
+  type: chapter
+  topic: robotics
+  url: "https://doi.org/10.1007/978-3-319-40003-7_7"
+- title: "Computer-aided Ear Diagnosis System based on CNN-LSTM Hybrid Learning Framework for Video Otoscopy Examination"
+  authors: "Viscaino, M., Maass, J. C., Délano, P. H., Auat Cheein, F."
+  venue: "IEEE Access, 9, 161292-161304"
+  year: 2021
+  type: journal
+  topic: ear
+  url: "https://doi.org/10.1109/ACCESS.2021.3132133"
+  featured: true
+- title: "Artificial intelligence for the early detection of colorectal cancer: A comprehensive review of its advantages and misconceptions"
+  authors: "Viscaino, M., Torres Bustos, J., Muñoz, P., Auat Cheein, C., Auat Cheein, F."
+  venue: "World Journal of Gastroenterology, 27(38), 6399-6414"
+  year: 2021
+  type: journal
+  topic: imaging
+  url: "https://doi.org/10.3748/wjg.v27.i38.6399"
+  featured: true
+- title: "Computer-aided diagnosis of external and middle ear conditions: A machine learning approach"
+  authors: "Viscaino, M., Maass, J. C., Délano, P. H., Torrente, M., Stott, C., Auat Cheein, F."
+  venue: "PLoS ONE, 15(3), e0229226"
+  year: 2020
+  type: journal
+  topic: ear
+  url: "https://doi.org/10.1371/journal.pone.0229226"
+  featured: true
+- title: "A fuzzy-based driver assistance system using human cognitive parameters and driving style information"
+  authors: "Vasconez, J. P., Viscaino, M., Guevara, L., Auat Cheein, F."
+  venue: "Cognitive Systems Research"
+  year: 2020
+  type: journal
+  topic: robotics
+  url: "https://doi.org/10.1016/j.cogsys.2020.08.007"
+- title: "Machine learning for computer-aided polyp detection using wavelets and content-based image"
+  authors: "Viscaino, M., Auat Cheein, F."
+  venue: "41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Berlin, 961-965"
+  year: 2019
+  type: conference
+  topic: imaging
+  url: "https://doi.org/10.1109/EMBC.2019.8857831"
+- title: "Two-wheeled inverted pendulum path planning: An experimental validation"
+  authors: "Villacrés, J., Viscaino, M., Herrera, M., Camacho, O., Chávez, D."
+  venue: "IEEE Ecuador Technical Chapters Meeting (ETCM), Guayaquil, 1-6"
+  year: 2016
+  type: conference
+  topic: robotics
+  url: "https://doi.org/10.1109/ETCM.2016.7750840"
+- title: "Real-time implementation of different controllers for a two-wheeled inverted pendulum"
+  authors: "Villacrés, J., Viscaino, M., Herrera, M., Camacho, O."
+  venue: "International Journal of Circuits, Systems and Signal Processing, 10, 281-290"
+  year: 2016
+  type: journal
+  topic: robotics
+- title: "Controllers comparison to stabilize a two-wheeled inverted pendulum: PID, LQR and sliding mode control"
+  authors: "Villacrés, J., Viscaino, M., Herrera, M., Camacho, O."
+  venue: "International Journal of Control Systems and Robotics, 1, 29-36"
+  year: 2016
+  type: journal
+  topic: robotics

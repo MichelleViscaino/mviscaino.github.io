@@ -1,0 +1,6 @@
+{%- assign p = include.paper -%}
+<li class="paper" data-type="{{ p.type }}">
+  <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p>{{ p.authors | replace: "Viscaino, M.", "<b>Viscaino, M.</b>" }}</p>
+  <p class="venue">{{ p.venue }}{% if include.year %}, {{ p.year }}{% endif %}</p>
+</li>

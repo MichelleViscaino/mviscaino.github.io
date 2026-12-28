@@ -1,0 +1,37 @@
+# Each "topic" matches the topic used in publications.yml.
+- topic: ear
+  title: Ear disease diagnosis
+  short: Reading otoscopy images and video to support the diagnosis of middle and external ear conditions.
+  text: >-
+    Computer-aided diagnosis from otoscopy, from classical machine learning on still images to
+    CNN-LSTM models that read the full video examination. This line of work includes a patent
+    granted in Chile in 2024 and AiSot and OTTO, two tele-examination projects funded by ANID, Chile.
+- topic: heart
+  title: Cardiovascular risk
+  short: AI support for cardiovascular risk stratification in Ecuador through the SICARD-IA project.
+  text: >-
+    I lead SICARD-IA, an intelligent system to support the diagnosis and stratification of
+    cardiovascular risk, running at Escuela Politécnica Nacional from 2026 to 2028.
+    It connects with my wider interest in clinical language processing and multimodal learning, and with
+    talks and writing for the cardiology community.
+- topic: imaging
+  title: Cancer imaging
+  short: Deep learning for liver angiography and for the early detection of colorectal cancer.
+  text: >-
+    As a postdoctoral researcher at the University of California, Davis, I used deep learning and
+    generative AI to improve the interpretability of digital subtraction angiography for liver cancer
+    diagnosis and treatment. Earlier work looked at polyp detection and the early detection of
+    colorectal cancer.
+- topic: agriculture
+  title: Precision agriculture
+  short: Computer vision that finds, tracks and counts fruit to estimate orchard production.
+  text: >-
+    Computer vision and sensing for the field: detecting apples that are partly hidden by leaves, and
+    comparing tracking-by-detection algorithms to estimate the production of an orchard.
+- topic: robotics
+  title: Robotics and control
+  short: Perception, control and origami-inspired design for robots that work around people.
+  text: >-
+    From stabilising a two-wheeled inverted pendulum to driver assistance and autonomous service
+    robots. Current interests include perception, origami-inspired design and AI
+    for aerial manipulators.

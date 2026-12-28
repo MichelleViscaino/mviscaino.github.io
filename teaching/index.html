@@ -1,0 +1,27 @@
+---
+title: Teaching
+permalink: /teaching/
+redirect_from: /teaching/instrumentation/
+lead: Courses, notes and class resources for my students at Escuela Politécnica Nacional.
+description: Courses and class materials by Michelle Viscaino.
+---
+<div class="band">
+  <h2>Courses</h2>
+  <ul class="courses">
+    {%- for c in site.data.courses %}
+    <li><h3>{{ c.title }}</h3><p>{{ c.code }}</p></li>
+    {%- endfor %}
+  </ul>
+  <p>If you are enrolled in one of my classes, check the <a href="https://aulasvirtuales.epn.edu.ec/">EPN virtual classroom</a> or our class channel for updates.</p>
+</div>
+<div class="band tint">
+  <h2>Class materials</h2>
+  {%- for c in site.data.courses %}{% if c.files %}
+  <h3>{{ c.title }}</h3>
+  <ul class="files">
+    {%- for f in c.files %}
+    <li><a href="../{{ f.path }}">{{ f.title }}</a><span>{{ f.about }}</span></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}{% endfor %}
+</div>
