@@ -1,0 +1,53 @@
+{%- include lang.html -%}
+<section class="band hero">
+  <div class="say">
+    <h1>{{ ui.headline }}</h1>
+    <p>{{ ui.intro }}</p>
+    <p class="acts"><a class="btn" href="{{ base }}research/">{{ ui.see }}</a> <a class="btn line" href="#contact">{{ ui.touch }}</a></p>
+  </div>
+  <img src="{{ root }}assets/img/michelle-viscaino.jpg" alt="Michelle Viscaino">
+</section>
+
+<section class="band">
+  <h2>{{ ui.research }}</h2>
+  <ul class="topics">
+    {%- for t in site.data.research %}
+    <li>
+      <a href="{{ base }}research/#{{ t.topic }}"><b>{{ t[k_title] }}</b></a>
+      <span>{{ t[k_short] }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="band tint about">
+  <div>
+    <h2>{{ ui.about }}</h2>
+    {%- for p in ui.bio %}
+    <p>{{ p }}</p>
+    {%- endfor %}
+  </div>
+  <dl class="path">
+    {%- for p in ui.path %}
+    <div><dt>{{ p.when }}</dt><dd>{{ p.what }}<span>{{ p.where }}</span></dd></div>
+    {%- endfor %}
+  </dl>
+</section>
+
+<section class="band two">
+  <div>
+    <h2>{{ ui.selected }}</h2>
+    <ul class="papers">
+      {%- assign featured = site.data.publications | where: "featured", true %}
+      {%- for p in featured %}{% include paper.html paper=p year=true %}{% endfor %}
+    </ul>
+    <p><a class="more" href="{{ base }}publications/">{{ ui.all_pubs }}</a></p>
+  </div>
+  <div>
+    <h2>{{ ui.news }}</h2>
+    <ul class="news">
+      {%- for n in site.data.news limit: 4 %}{% include news-item.html item=n %}{% endfor %}
+    </ul>
+    <p><a class="more" href="{{ base }}news/">{{ ui.all_news }}</a></p>
+  </div>
+</section>

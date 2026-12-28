@@ -1,0 +1,6 @@
+{%- include lang.html -%}
+<div class="band">
+  <ul class="news wide">
+    {%- for n in site.data.news %}{% include news-item.html item=n %}{% endfor %}
+  </ul>
+</div>

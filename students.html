@@ -2,15 +2,6 @@
 title: Students
 permalink: /students/
 lead: I am grateful to the students I have worked with and supervised.
-description: Students supervised by Michelle Viscaino.
+description: "Students, Michelle Viscaino."
 ---
-<div class="band">
-  {%- for g in site.data.students %}{% if g.people.size > 0 %}
-  <h2>{{ g.group }}</h2>
-  <ul class="rows people">
-    {%- for s in g.people %}
-    <li><div><h3>{{ s.name }}</h3><p>{{ s.degree }}{% if s.note %} ({{ s.note }}){% endif %}</p></div><div><p><b>{{ s.topic }}</b></p><p>{{ s.place }}</p></div></li>
-    {%- endfor %}
-  </ul>
-  {%- endif %}{% endfor %}
-</div>
+{% include pages/students.html %}

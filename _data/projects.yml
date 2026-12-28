@@ -1,37 +1,55 @@
 # Newest first.
 - title: "PetroScan: XY-theta mechatronic platform for the automated acquisition and mosaic reconstruction of petrographic thin sections"
+  title_es: "PetroScan: plataforma mecatrónica XY-theta para la adquisición automatizada y reconstrucción tipo mosaico de láminas delgadas petrográficas"
   role: Principal Investigator
+  role_es: Directora
   years: 2026 to 2027
   funder: "Escuela Politécnica Nacional, Ecuador (PII-DACI-2026-01)"
 - title: "SICARD-IA: Intelligent system to support the diagnosis and stratification of cardiovascular risk"
+  title_es: "SICARD-IA: Sistema inteligente de apoyo al diagnóstico y estratificación de riesgo cardiovascular"
   role: Principal Investigator
+  role_es: Directora
   years: 2026 to 2028
   funder: "Escuela Politécnica Nacional, Ecuador (PISF-25-22)"
 - title: "Artificial intelligence techniques applied to an aerial manipulator in semi-structured environments"
+  title_es: "Técnicas de inteligencia artificial aplicadas a un manipulador aéreo en ambientes semiestructurados"
   role: Co-Investigator
+  role_es: Coinvestigadora
   years: 2024 to 2026
   funder: "Escuela Politécnica Nacional, Ecuador (PIS-23-09)"
 - title: "OTTO: Tele-examination system for ear, nose and throat diseases"
+  title_es: "OTTO: Sistema de teleexamen para enfermedades de oído, nariz y garganta"
   role: Co-Principal Investigator
+  role_es: Codirectora
   years: 2022 to 2023
   funder: "ANID Startup Ciencia, Chile (SUC220099)"
 - title: "Simbiotica: a healthtech startup"
+  title_es: "Simbiotica: startup de tecnología para la salud"
   role: Co-founder
+  role_es: Cofundadora
   years: "2022"
   funder: "CORFO Startup Chile (22IGN-208089)"
 - title: "AiSot: artificial intelligence for medical diagnosis and tele-examination of ear diseases"
+  title_es: "AiSot: inteligencia artificial para el diagnóstico médico y teleexamen de enfermedades del oído"
   role: Principal Investigator
+  role_es: Directora
   years: 2021 to 2023
   funder: "ANID Startup Ciencia, Chile (SUC210060)"
 - title: "Artificial intelligence-based assisted diagnostic system for ear diseases"
+  title_es: "Sistema de diagnóstico asistido por inteligencia artificial para enfermedades del oído"
   role: Co-Investigator
+  role_es: Coinvestigadora
   years: 2021 to 2022
   funder: "CORFO Crea y Valida, Chile (21CVM-1570029)"
 - title: "AMIRA: Ear, nose and throat diseases diagnosis assistant based on machine learning"
+  title_es: "AMIRA: asistente de diagnóstico de enfermedades de oído, nariz y garganta basado en aprendizaje automático"
   role: Graduate Researcher
+  role_es: Investigadora de posgrado
   years: 2018 to 2020
   funder: "USM-AC3E, Chile"
 - title: "Air-conditioned chamber for the transport of crustaceans and mollusks from the Ecuadorian mangrove"
+  title_es: "Cámara climatizada para el transporte de crustáceos y moluscos del manglar ecuatoriano"
   role: Engineering Manager
+  role_es: Gerente de ingeniería
   years: 2016 to 2017
   funder: "SENESCYT, Ecuador (PIC-14-INP-001)"

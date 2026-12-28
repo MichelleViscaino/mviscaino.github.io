@@ -1,14 +1,39 @@
-# Groups appear in this order; a group without people is not shown.
-# "note" is optional, for example: co-advised with J. Pérez.
-- group: Undergraduate thesis students
+# Groups appear in this order. Fields ending in _es are the Spanish version.
+# topic is shown in parentheses after the name; detail is optional.
+- group: Doctoral students
+  group_es: Estudiantes de doctorado
   people:
+    - name: Walter Cargua, MSc
+      topic: multimodal learning
+      topic_es: aprendizaje multimodal
+- group: Master’s students
+  group_es: Estudiantes de maestría
+  people:
+    - name: Sebastián Acosta
+      topic: intelligent recommender with confidence estimation
+      topic_es: recomendador inteligente con estimación de confianza
+- group: Undergraduate students
+  group_es: Estudiantes de pregrado
+  people:
+    - name: Galileo Travez
+      topic: autonomous harvesting
+      topic_es: cosecha autónoma
+      detail: Escuela Politécnica Nacional, Ecuador
+    - name: Juan Zhindon
+      topic: autonomous harvesting
+      topic_es: cosecha autónoma
+      detail: Escuela Politécnica Nacional, Ecuador
+    - name: Luis Villamarían
+      topic: autonomous harvesting
+      topic_es: cosecha autónoma
+      detail: Escuela Politécnica Nacional, Ecuador
     - name: Pablo Vargas Espinoza
-      degree: B.S. in Robotics and Automation Engineering, 2023
-      place: Universidad Andrés Bello, Chile
-      topic: Analysis of Deep Learning Techniques in Middle Ear Image Classification
-      note: co-supervised
+      topic: deep learning for middle ear image classification
+      topic_es: aprendizaje profundo para clasificar imágenes del oído medio
+      detail: B.S. in Robotics and Automation Engineering, 2023. Universidad Andrés Bello, Chile. Co-supervised.
+      detail_es: Ingeniería en Robótica y Automatización, 2023. Universidad Andrés Bello, Chile. Codirección.
     - name: Matías Contreras Mena
-      degree: B.S. in Electronic Engineering, 2021
-      place: Universidad Técnica Federico Santa María, Chile
-      topic: Development of training software for the otorhinolaryngology specialty
-      note: co-supervised
+      topic: training software for otorhinolaryngology
+      topic_es: software de entrenamiento para otorrinolaringología
+      detail: B.S. in Electronic Engineering, 2021. Universidad Técnica Federico Santa María, Chile. Co-supervised.
+      detail_es: Ingeniería Electrónica, 2021. Universidad Técnica Federico Santa María, Chile. Codirección.

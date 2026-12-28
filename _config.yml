@@ -11,13 +11,13 @@ email: michelle.viscaino@epn.edu.ec
 
 # Top menu
 nav:
-  - { title: About, path: "/" }
-  - { title: Research, path: "/research/" }
-  - { title: Publications, path: "/publications/" }
-  - { title: Awards, path: "/awards/" }
-  - { title: Teaching, path: "/teaching/" }
-  - { title: Students, path: "/students/" }
-  - { title: News, path: "/news/" }
+  - { title: About, title_es: Inicio, path: "/" }
+  - { title: Research, title_es: Investigación, path: "/research/" }
+  - { title: Publications, title_es: Publicaciones, path: "/publications/" }
+  - { title: Awards, title_es: Premios, path: "/awards/" }
+  - { title: Teaching, title_es: Docencia, path: "/teaching/" }
+  - { title: Students, title_es: Estudiantes, path: "/students/" }
+  - { title: News, title_es: Noticias, path: "/news/" }
 
 profiles:
   - { title: Google Scholar, url: "https://scholar.google.com/citations?user=bFhj5eQAAAAJ&hl=en" }
@@ -30,8 +30,14 @@ plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
 
+description_es: >-
+  Michelle Viscaino, PhD. Profesora de la Escuela Politécnica Nacional, Quito.
+  Inteligencia artificial para medicina, agricultura y robótica.
+
 defaults:
   - scope: { path: "" }
-    values: { layout: default }
+    values: { layout: default, lang: en }
+  - scope: { path: "es" }
+    values: { layout: default, lang: es }
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]

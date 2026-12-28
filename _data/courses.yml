@@ -1,20 +1,30 @@
 # To share a file, put the PDF in assets/teaching/ and add it under "files" (see the example below).
 - title: Electronic Instrumentation and laboratory
+  title_es: "Instrumentación Electrónica y laboratorio"
   code: MCTD552
   files:
     - title: Temperature transducers and RTDs
+      title_es: "Transductores de temperatura y RTD"
       about: Class notes, 2025-B, PDF in Spanish
+      about_es: "Apuntes de clase, 2025-B, PDF"
       path: assets/teaching/instrumentation/notes/01_introduccion_RTD.pdf
     - title: Signal conditioning exercises with solutions
+      title_es: "Ejercicios resueltos de acondicionamiento de señal"
       about: Evaluation 3, 2025-B, PDF in Spanish
+      about_es: "Evaluación 3, 2025-B, PDF"
       path: assets/teaching/instrumentation/exams/ejercicios_resueltos.pdf
 - title: Sensors and Transducers and laboratory
+  title_es: "Sensores y Transductores y laboratorio"
   code: IEAD513, IEAD513L
 - title: SCADA Systems and laboratory
+  title_es: "Sistemas SCADA y laboratorio"
   code: IEAD823, IEAD823L
 - title: Industrial Instrumentation laboratory
+  title_es: "Laboratorio de Instrumentación Industrial"
   code: IEAD613L
 - title: Organizational Management
+  title_es: "Gestión Organizacional"
   code: ADMD511
 - title: Entrepreneurship
+  title_es: "Emprendimiento"
   code: ADMD700

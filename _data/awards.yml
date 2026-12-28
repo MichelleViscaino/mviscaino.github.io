@@ -2,27 +2,45 @@
 - year: 2021
   title: "National Innovation Award, AVONNI Regional"
   text: "AMIRA, an ear, nose and throat diagnosis assistant based on machine learning."
+  title_es: "Premio Nacional de Innovación, AVONNI Regional"
+  text_es: "AMIRA, un asistente de diagnóstico de oído, nariz y garganta basado en aprendizaje automático."
 - year: 2021
   title: "Grand Prize, 5-Minute Video Clip Contest, IEEE International Conference on Image Processing"
   text: "Automatic medical diagnosis and image quality enhancement for video otoscopy examination."
+  title_es: "Gran Premio, concurso de video de 5 minutos, IEEE International Conference on Image Processing"
+  text_es: "Diagnóstico médico automático y mejora de la calidad de imagen para videootoscopía."
 - year: 2020
   title: "Best National Innovation/Technology Development"
   text: "PAOME, an AI-based ENT learning platform for physicians and students. Chilean Electrical and Electronics Industry Association (AIE)."
+  title_es: "Mejor innovación o desarrollo tecnológico nacional"
+  text_es: "PAOME, una plataforma de aprendizaje de otorrinolaringología con IA para médicos y estudiantes. Asociación de la Industria Eléctrica y Electrónica de Chile (AIE)."
 - year: 2020
   title: "Best Paper Award, 76th Chilean Congress of Otorhinolaryngology"
   text: "Artificial intelligence-based system to assist in the diagnosis of middle and outer ear diseases."
+  title_es: "Premio al mejor trabajo, 76.º Congreso Chileno de Otorrinolaringología"
+  text_es: "Sistema basado en inteligencia artificial para apoyar el diagnóstico de enfermedades del oído medio y externo."
 - year: 2020
   title: "Incentive program for scientific research, 2020 and 2021"
   text: "Universidad Técnica Federico Santa María, Chile."
+  title_es: "Programa de incentivo a la investigación científica, 2020 y 2021"
+  text_es: "Universidad Técnica Federico Santa María, Chile."
 - year: 2019
   title: "Best National Innovation/Technology Development"
   text: "AMIRA. Chilean Electrical and Electronics Industry Association (AIE)."
+  title_es: "Mejor innovación o desarrollo tecnológico nacional"
+  text_es: "AMIRA. Asociación de la Industria Eléctrica y Electrónica de Chile (AIE)."
 - year: 2018
   title: "National PhD Scholarship, 2018 to 2022"
   text: "Agencia Nacional de Investigación y Desarrollo (ANID), Chile."
+  title_es: "Beca de Doctorado Nacional, 2018 a 2022"
+  text_es: "Agencia Nacional de Investigación y Desarrollo (ANID), Chile."
 - year: 2016
   title: "Second place, Balancing Robot Race, Robot Games Zero Latitude"
   text: "Yachay Tech University, Ecuador."
+  title_es: "Segundo lugar, carrera de robots balancines, Robot Games Zero Latitude"
+  text_es: "Universidad Yachay Tech, Ecuador."
 - year: 2015
   title: "First place, Balancing category, UMEBOT X national robotics competition"
   text: "Escuela Politécnica Nacional, Ecuador."
+  title_es: "Primer lugar, categoría Balancing, concurso nacional de robótica UMEBOT X"
+  text_es: "Escuela Politécnica Nacional, Ecuador."

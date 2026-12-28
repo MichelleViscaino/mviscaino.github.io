@@ -1,36 +1,51 @@
 # Each "topic" matches the topic used in publications.yml.
 - topic: ear
+  text_es: "Diagnóstico asistido por computador a partir de otoscopía, desde aprendizaje automático clásico en imágenes fijas hasta modelos CNN-LSTM que leen el video completo del examen. Esta línea incluye una patente concedida en Chile en 2024 y AiSot y OTTO, dos proyectos de teleexamen financiados por ANID, Chile."
   title: Ear disease diagnosis
+  title_es: "Diagnóstico de enfermedades del oído"
   short: Reading otoscopy images and video to support the diagnosis of middle and external ear conditions.
+  short_es: "Análisis de imágenes y video de otoscopía para apoyar el diagnóstico de afecciones del oído medio y externo."
   text: >-
     Computer-aided diagnosis from otoscopy, from classical machine learning on still images to
     CNN-LSTM models that read the full video examination. This line of work includes a patent
     granted in Chile in 2024 and AiSot and OTTO, two tele-examination projects funded by ANID, Chile.
 - topic: heart
+  text_es: "Dirijo SICARD-IA, un sistema inteligente de apoyo al diagnóstico y estratificación de riesgo cardiovascular, en la Escuela Politécnica Nacional de 2026 a 2028. Se conecta con mi interés en el procesamiento de lenguaje clínico y el aprendizaje multimodal, y con charlas y artículos para la comunidad de cardiología."
   title: Cardiovascular risk
+  title_es: "Riesgo cardiovascular"
   short: AI support for cardiovascular risk stratification in Ecuador through the SICARD-IA project.
+  short_es: "IA de apoyo para la estratificación de riesgo cardiovascular en Ecuador, con el proyecto SICARD-IA."
   text: >-
     I lead SICARD-IA, an intelligent system to support the diagnosis and stratification of
     cardiovascular risk, running at Escuela Politécnica Nacional from 2026 to 2028.
     It connects with my wider interest in clinical language processing and multimodal learning, and with
     talks and writing for the cardiology community.
 - topic: imaging
+  text_es: "Como investigadora postdoctoral en la Universidad de California, Davis, usé aprendizaje profundo e IA generativa para mejorar la interpretación de la angiografía por sustracción digital en el diagnóstico y tratamiento del cáncer de hígado. Antes trabajé en detección de pólipos y detección temprana del cáncer colorrectal."
   title: Cancer imaging
+  title_es: "Imágenes para el cáncer"
   short: Deep learning for liver angiography and for the early detection of colorectal cancer.
+  short_es: "Aprendizaje profundo para angiografía hepática y para la detección temprana del cáncer colorrectal."
   text: >-
     As a postdoctoral researcher at the University of California, Davis, I used deep learning and
     generative AI to improve the interpretability of digital subtraction angiography for liver cancer
     diagnosis and treatment. Earlier work looked at polyp detection and the early detection of
     colorectal cancer.
 - topic: agriculture
+  text_es: "Visión por computador y sensores para el campo: detección de manzanas parcialmente ocultas por hojas y comparación de algoritmos de seguimiento por detección para estimar la producción de un huerto."
   title: Precision agriculture
+  title_es: "Agricultura de precisión"
   short: Computer vision that finds, tracks and counts fruit to estimate orchard production.
+  short_es: "Visión por computador que detecta, sigue y cuenta frutos para estimar la producción de un huerto."
   text: >-
     Computer vision and sensing for the field: detecting apples that are partly hidden by leaves, and
     comparing tracking-by-detection algorithms to estimate the production of an orchard.
 - topic: robotics
+  text_es: "Desde la estabilización de un péndulo invertido de dos ruedas hasta la asistencia al conductor y los robots de servicio autónomos. Hoy me interesan la percepción, el diseño inspirado en origami y la IA para manipuladores aéreos."
   title: Robotics and control
+  title_es: "Robótica y control"
   short: Perception, control and origami-inspired design for robots that work around people.
+  short_es: "Percepción, control y diseño inspirado en origami para robots que trabajan cerca de las personas."
   text: >-
     From stabilising a two-wheeled inverted pendulum to driver assistance and autonomous service
     robots. Current interests include perception, origami-inspired design and AI

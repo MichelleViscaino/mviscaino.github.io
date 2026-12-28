@@ -1,0 +1,20 @@
+{%- comment -%}
+  Sets the variables every page uses:
+  ui = fixed texts, sfx = "_es" on Spanish pages, root = path to the site root, base = root of this language.
+{%- endcomment -%}
+{%- capture root -%}{% include root.html %}{%- endcapture -%}
+{%- assign ui = site.data.ui[page.lang] -%}
+{%- if page.lang == "es" -%}
+  {%- assign sfx = "_es" -%}{%- assign base = root | append: "es/" -%}
+{%- else -%}
+  {%- assign sfx = "" -%}{%- assign base = root -%}
+{%- endif -%}
+{%- assign k_title = "title" | append: sfx -%}
+{%- assign k_text = "text" | append: sfx -%}
+{%- assign k_short = "short" | append: sfx -%}
+{%- assign k_date = "date" | append: sfx -%}
+{%- assign k_role = "role" | append: sfx -%}
+{%- assign k_about = "about" | append: sfx -%}
+{%- assign k_group = "group" | append: sfx -%}
+{%- assign k_topic = "topic" | append: sfx -%}
+{%- assign k_detail = "detail" | append: sfx -%}

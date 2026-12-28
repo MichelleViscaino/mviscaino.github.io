@@ -1,0 +1,17 @@
+{%- include lang.html -%}
+<div class="band">
+  <h2>{{ ui.awards }}</h2>
+  <ul class="rows">
+    {%- for a in site.data.awards %}
+    <li><span>{{ a.year }}</span><div><h3>{{ a[k_title] }}</h3><p>{{ a[k_text] }}</p></div></li>
+    {%- endfor %}
+  </ul>
+</div>
+<div class="band tint">
+  <h2>{{ ui.service }}</h2>
+  <ul class="rows">
+    {%- for s in ui.service_rows %}
+    <li><span>{{ s.k }}</span><p>{{ s.v }}</p></li>
+    {%- endfor %}
+  </ul>
+</div>

@@ -3,31 +3,6 @@ title: Research
 permalink: /research/
 redirect_from: /projects/
 lead: My research focuses on deep learning and representation learning for machine perception, with an emphasis on generative, self-supervised and foundation models, applied to healthcare, agriculture and robotics.
-description: Research areas and projects of Michelle Viscaino in medical AI, precision agriculture and robotics.
+description: "Research, Michelle Viscaino."
 ---
-<div class="band areas">
-{%- for t in site.data.research %}
-  <section id="{{ t.topic }}">
-    <h2>{{ t.title }}</h2>
-    <div>
-      <p>{{ t.text }}</p>
-      {%- assign ps = site.data.publications | where: "topic", t.topic %}
-      {%- if ps.size > 0 %}
-      <ul class="papers small">
-        {%- for p in ps %}
-        <li><span>{{ p.year }}</span> {% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</li>
-        {%- endfor %}
-      </ul>
-      {%- endif %}
-    </div>
-  </section>
-{%- endfor %}
-</div>
-<div class="band tint" id="projects">
-  <h2>Projects</h2>
-  <ul class="rows">
-    {%- for p in site.data.projects %}
-    <li><span>{{ p.years }}</span><div><h3>{{ p.title }}</h3><p>{{ p.role }}. {{ p.funder }}</p></div></li>
-    {%- endfor %}
-  </ul>
-</div>
+{% include pages/research.html %}

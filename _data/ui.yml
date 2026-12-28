@@ -1,0 +1,79 @@
+# Fixed texts of the site in both languages.
+en:
+  switch: Español
+  skip: Skip to content
+  to: " to "
+  touch: Get in touch
+  touch_text: I am glad to hear from students, clinicians and research partners.
+  dept: Department of Automation and Industrial Control
+  headline: Artificial intelligence that helps people see and decide
+  intro: 'I am Michelle Viscaino, Assistant Professor at <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a> in Quito, Ecuador. I work on AI for healthcare, agriculture and robotics.'
+  see: See my research
+  research: Research
+  about: About me
+  bio:
+    - 'I’m passionate about creating cutting-edge technology for medical applications. My journey began with an engineering degree in electronics and control at <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a> in Quito, and continued with a PhD in electronic engineering at <a href="https://usm.cl/">Universidad Técnica Federico Santa María</a> in Valparaíso, Chile.'
+    - 'Along the way I discovered my true love: applying artificial intelligence to solve medical challenges. As a postdoctoral researcher at the <a href="https://datalab.ucdavis.edu/team/">University of California, Davis</a>, I used deep learning and generative AI to make digital subtraction angiography easier to interpret in liver cancer care.'
+    - I am now back at Escuela Politécnica Nacional as a tenured Assistant Professor in the Department of Automation and Industrial Control, and advisor of its Women in Engineering student branch. I also co-founded Simbiotica, a health technology startup in Chile, and led its technology until 2024.
+  path:
+    - { when: 2025 to now, what: Tenured Assistant Professor, where: "Escuela Politécnica Nacional, Ecuador" }
+    - { when: 2024 to 2025, what: Postdoctoral researcher, where: "University of California, Davis, USA" }
+    - { when: 2018 to 2023, what: "PhD, Electronic Engineering", where: "Universidad Técnica Federico Santa María, Chile" }
+    - { when: 2011 to 2016, what: Electronics and Control Engineering, where: "Escuela Politécnica Nacional, Ecuador" }
+  selected: Selected publications
+  all_pubs: All publications
+  news: News
+  all_news: All news
+  projects: Projects
+  filter: Filter by type
+  all: All
+  kinds: "journal:Journal papers,conference:Conference papers,chapter:Book chapters,patent:Patents"
+  scholar: The full record, with citations, is on
+  awards: Awards and honors
+  service: Service
+  service_rows:
+    - { k: Reviewer, v: "Scientific Reports, PLOS ONE, Artificial Intelligence Review, BMC Medical Informatics and Decision Making, BioMedical Engineering OnLine, Computers and Electronics in Agriculture, Smart Agricultural Technology." }
+    - { k: Member, v: "IEEE, IEEE Engineering in Medicine and Biology Society, IEEE Robotics and Automation Society, IEEE Women in Engineering." }
+    - { k: Advisor, v: "Women in Engineering student branch, Escuela Politécnica Nacional, since 2026." }
+  courses: Courses
+  enrolled: 'If you are enrolled in one of my classes, check the <a href="https://aulasvirtuales.epn.edu.ec/">EPN virtual classroom</a> or our class channel for updates.'
+  materials: Class materials
+es:
+  switch: English
+  skip: Ir al contenido
+  to: " a "
+  touch: Contacto
+  touch_text: Me alegra recibir mensajes de estudiantes, profesionales de la salud y colegas de investigación.
+  dept: Departamento de Automatización y Control Industrial
+  headline: Inteligencia artificial que ayuda a ver y decidir
+  intro: 'Soy Michelle Viscaino, profesora de la <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a> en Quito, Ecuador. Trabajo en inteligencia artificial para salud, agricultura y robótica.'
+  see: Ver mi investigación
+  research: Investigación
+  about: Sobre mí
+  bio:
+    - 'Me apasiona crear tecnología de vanguardia para aplicaciones médicas. Mi camino empezó con la ingeniería en electrónica y control en la <a href="https://www.epn.edu.ec/">Escuela Politécnica Nacional</a>, en Quito, y siguió con un doctorado en ingeniería electrónica en la <a href="https://usm.cl/">Universidad Técnica Federico Santa María</a>, en Valparaíso, Chile.'
+    - 'En el camino descubrí lo que más me gusta: aplicar la inteligencia artificial a problemas médicos. Como investigadora postdoctoral en la <a href="https://datalab.ucdavis.edu/team/">Universidad de California, Davis</a>, usé aprendizaje profundo e IA generativa para facilitar la interpretación de la angiografía por sustracción digital en el cáncer de hígado.'
+    - Hoy estoy de vuelta en la Escuela Politécnica Nacional como profesora titular auxiliar del Departamento de Automatización y Control Industrial, y asesoro a su rama estudiantil Women in Engineering. También cofundé Simbiotica, una startup de tecnología para la salud en Chile, y dirigí su tecnología hasta 2024.
+  path:
+    - { when: 2025 a hoy, what: Profesora titular auxiliar, where: "Escuela Politécnica Nacional, Ecuador" }
+    - { when: 2024 a 2025, what: Investigadora postdoctoral, where: "Universidad de California, Davis, EE. UU." }
+    - { when: 2018 a 2023, what: Doctorado en Ingeniería Electrónica, where: "Universidad Técnica Federico Santa María, Chile" }
+    - { when: 2011 a 2016, what: Ingeniería en Electrónica y Control, where: "Escuela Politécnica Nacional, Ecuador" }
+  selected: Publicaciones destacadas
+  all_pubs: Todas las publicaciones
+  news: Noticias
+  all_news: Todas las noticias
+  projects: Proyectos
+  filter: Filtrar por tipo
+  all: Todas
+  kinds: "journal:Artículos,conference:Conferencias,chapter:Capítulos de libro,patent:Patentes"
+  scholar: El registro completo, con citas, está en
+  awards: Premios y reconocimientos
+  service: Servicio académico
+  service_rows:
+    - { k: Revisora, v: "Scientific Reports, PLOS ONE, Artificial Intelligence Review, BMC Medical Informatics and Decision Making, BioMedical Engineering OnLine, Computers and Electronics in Agriculture, Smart Agricultural Technology." }
+    - { k: Miembro, v: "IEEE, IEEE Engineering in Medicine and Biology Society, IEEE Robotics and Automation Society, IEEE Women in Engineering." }
+    - { k: Asesora, v: "Rama estudiantil Women in Engineering, Escuela Politécnica Nacional, desde 2026." }
+  courses: Cursos
+  enrolled: 'Si estás en una de mis clases, revisa el <a href="https://aulasvirtuales.epn.edu.ec/">aula virtual de la EPN</a> o el canal del curso para ver novedades.'
+  materials: Material de clases

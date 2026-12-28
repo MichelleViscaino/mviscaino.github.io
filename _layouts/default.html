@@ -1,30 +1,41 @@
-{%- capture root -%}{% include root.html %}{%- endcapture -%}
+{%- include lang.html -%}
+{%- assign en_url = page.url | replace_first: "/es/", "/" -%}
+{%- assign en_path = en_url | remove_first: "/" -%}
+{%- assign k_desc = "description" | append: sfx -%}
+{%- assign desc = page.description | default: site[k_desc] | strip_newlines | escape -%}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <title>{% if en_url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ desc }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
+  <link rel="alternate" hreflang="es" href="{{ site.url }}/es{{ en_url }}">
   <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
-  <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <meta property="og:description" content="{{ desc }}">
   <meta property="og:image" content="{{ site.url }}/assets/img/michelle-viscaino.jpg">
   <link rel="icon" href="{{ root }}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{{ root }}assets/css/style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">{{ ui.skip }}</a>
   <header class="top">
-    <a class="name" href="{{ root }}">{{ site.title }}</a>
+    <a class="name" href="{{ base }}">{{ site.title }}</a>
     <nav aria-label="Main">
       {%- for l in site.nav %}
-      <a href="{{ root }}{{ l.path | remove_first: '/' }}"{% if page.url == l.path %} aria-current="page"{% endif %}>{{ l.title }}</a>
+      <a href="{{ base }}{{ l.path | remove_first: '/' }}"{% if en_url == l.path %} aria-current="page"{% endif %}>{{ l[k_title] }}</a>
       {%- endfor %}
+      {%- if page.lang == "es" %}
+      <a class="lang" lang="en" href="{{ root }}{{ en_path }}">{{ ui.switch }}</a>
+      {%- else %}
+      <a class="lang" lang="es" href="{{ root }}es/{{ en_path }}">{{ ui.switch }}</a>
+      {%- endif %}
     </nav>
   </header>
   <main id="main">
-    {%- if page.url != "/" %}
+    {%- if en_url != "/" %}
     <div class="band head">
       <h1>{{ page.title }}</h1>
       {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
@@ -34,12 +45,12 @@
   </main>
   <footer class="band contact" id="contact">
     <div>
-      <h2>Get in touch</h2>
-      <p>I am glad to hear from students, clinicians and research partners.</p>
+      <h2>{{ ui.touch }}</h2>
+      <p>{{ ui.touch_text }}</p>
       <p><a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </div>
     <div>
-      <p>Department of Automation and Industrial Control<br>Escuela Politécnica Nacional<br>Quito, Ecuador</p>
+      <p>{{ ui.dept }}<br>Escuela Politécnica Nacional<br>Quito, Ecuador</p>
       <ul class="links">
         {%- for p in site.profiles %}
         <li><a href="{{ p.url }}">{{ p.title }}</a></li>

@@ -1,0 +1,27 @@
+{%- include lang.html -%}
+<div class="band areas">
+{%- for t in site.data.research %}
+  <section id="{{ t.topic }}">
+    <h2>{{ t[k_title] }}</h2>
+    <div>
+      <p>{{ t[k_text] }}</p>
+      {%- assign ps = site.data.publications | where: "topic", t.topic %}
+      {%- if ps.size > 0 %}
+      <ul class="papers small">
+        {%- for p in ps %}
+        <li><span>{{ p.year }}</span> {% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+  </section>
+{%- endfor %}
+</div>
+<div class="band tint" id="projects">
+  <h2>{{ ui.projects }}</h2>
+  <ul class="rows">
+    {%- for p in site.data.projects %}
+    <li><span>{{ p.years | replace: " to ", ui.to }}</span><div><h3>{{ p[k_title] }}</h3><p>{{ p[k_role] }}. {{ p.funder }}</p></div></li>
+    {%- endfor %}
+  </ul>
+</div>

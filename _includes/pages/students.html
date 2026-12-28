@@ -1,0 +1,14 @@
+{%- include lang.html -%}
+<div class="band people">
+  {%- for g in site.data.students %}
+  <section>
+    <h2>{{ g[k_group] }}</h2>
+    <ul>
+      {%- for s in g.people %}
+      {%- assign detail = s[k_detail] | default: s.detail %}
+      <li><h3>{{ s.name }} <span>({{ s[k_topic] | default: s.topic }})</span></h3>{% if detail %}<p>{{ detail }}</p>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

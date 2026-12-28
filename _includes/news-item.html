@@ -1,6 +1,7 @@
 {%- assign n = include.item -%}
+{%- assign n_title = n[k_title] | default: n.title -%}
 <li>
-  <time>{{ n.date }}</time>
-  <div><h3>{% if n.link %}<a href="{{ n.link }}">{{ n.title }}</a>{% else %}{{ n.title }}{% endif %}</h3>
-  <p>{{ n.text }}</p></div>
+  <time>{{ n[k_date] | default: n.date }}</time>
+  <div><h3>{% if n.link %}<a href="{{ n.link }}">{{ n_title }}</a>{% else %}{{ n_title }}{% endif %}</h3>
+  <p>{{ n[k_text] | default: n.text }}</p></div>
 </li>

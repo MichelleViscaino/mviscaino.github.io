@@ -1,0 +1,21 @@
+{%- include lang.html -%}
+<div class="band">
+  <h2>{{ ui.courses }}</h2>
+  <ul class="courses">
+    {%- for c in site.data.courses %}
+    <li><h3>{{ c[k_title] }}</h3><p>{{ c.code }}</p></li>
+    {%- endfor %}
+  </ul>
+  <p>{{ ui.enrolled }}</p>
+</div>
+<div class="band tint">
+  <h2>{{ ui.materials }}</h2>
+  {%- for c in site.data.courses %}{% if c.files %}
+  <h3>{{ c[k_title] }}</h3>
+  <ul class="files">
+    {%- for f in c.files %}
+    <li><a href="{{ root }}{{ f.path }}">{{ f[k_title] | default: f.title }}</a><span>{{ f[k_about] | default: f.about }}</span></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}{% endfor %}
+</div>

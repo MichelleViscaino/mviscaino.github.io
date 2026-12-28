@@ -2,37 +2,6 @@
 title: Publications
 permalink: /publications/
 lead: Journal papers, conference papers, a book chapter and a patent.
-description: Publications of Michelle Viscaino.
+description: "Publications, Michelle Viscaino."
 ---
-<div class="band">
-  <div class="filters" role="group" aria-label="Filter by type">
-    <button type="button" data-show="all" aria-pressed="true">All ({{ site.data.publications | size }})</button>
-    {%- assign kinds = "journal:Journal papers,conference:Conference papers,chapter:Book chapters,patent:Patents" | split: "," %}
-    {%- for k in kinds %}{% assign kv = k | split: ":" %}{% assign n = site.data.publications | where: "type", kv[0] | size %}
-    {%- if n > 0 %}
-    <button type="button" data-show="{{ kv[0] }}" aria-pressed="false">{{ kv[1] }} ({{ n }})</button>
-    {%- endif %}{% endfor %}
-  </div>
-  {%- assign years = site.data.publications | group_by: "year" %}
-  {%- for y in years %}
-  <section class="year">
-    <h2>{{ y.name }}</h2>
-    <ul class="papers">{% for p in y.items %}{% include paper.html paper=p %}{% endfor %}</ul>
-  </section>
-  {%- endfor %}
-  <p>The full record, with citations, is on <a href="{{ site.profiles[0].url }}">Google Scholar</a>.</p>
-</div>
-<script>
-{
-  const buttons = document.querySelectorAll('.filters button');
-  buttons.forEach(b => b.addEventListener('click', () => {
-    buttons.forEach(o => o.setAttribute('aria-pressed', o === b));
-    document.querySelectorAll('.paper').forEach(p => {
-      p.hidden = b.dataset.show !== 'all' && p.dataset.type !== b.dataset.show;
-    });
-    document.querySelectorAll('.year').forEach(y => {
-      y.hidden = !y.querySelector('.paper:not([hidden])');
-    });
-  }));
-}
-</script>
+{% include pages/publications.html %}
