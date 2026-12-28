@@ -10,14 +10,17 @@
 
 <section class="band">
   <h2>{{ ui.research }}</h2>
-  <ul class="topics">
-    {%- for t in site.data.research %}
-    <li>
-      <a href="{{ base }}research/#{{ t.topic }}"><b>{{ t[k_title] }}</b></a>
-      <span>{{ t[k_short] }}</span>
-    </li>
-    {%- endfor %}
-  </ul>
+  <div class="see">
+    <ul class="topics">
+      {%- for t in site.data.research %}
+      <li data-topic="{{ t.topic }}">
+        <a href="{{ base }}research/#{{ t.topic }}"><b>{{ t[k_title] }}</b></a>
+        <span>{{ t[k_short] }}</span>
+      </li>
+      {%- endfor %}
+    </ul>
+    <div class="pic"><canvas id="points" aria-hidden="true"></canvas></div>
+  </div>
 </section>
 
 <section class="band tint about">
@@ -51,3 +54,4 @@
     <p><a class="more" href="{{ base }}news/">{{ ui.all_news }}</a></p>
   </div>
 </section>
+<script src="{{ root }}assets/js/points.js"></script>

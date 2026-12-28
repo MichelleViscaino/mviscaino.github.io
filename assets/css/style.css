@@ -50,11 +50,14 @@ a:hover { text-decoration-thickness: 2px; }
 .head { padding-block: clamp(32px, 5vw, 64px) 0; }
 .head p { font-size: 20px; line-height: 1.55; margin: 16px 0 0; color: var(--soft); }
 
-.topics li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 4px 32px; padding: 18px 0; border-top: 1px solid var(--line); }
+.see { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px clamp(32px, 6vw, 88px); align-items: center; }
+.see canvas { width: 100%; max-width: 460px; aspect-ratio: 1; margin: 0 auto; display: block; }
+.topics li { padding: 18px 0; border-top: 1px solid var(--line); color: var(--soft); transition: color .3s, border-color .3s; }
+.topics li.on { color: var(--ink); border-color: var(--ink); }
 .topics a { text-decoration: none; }
 .topics a:hover { text-decoration: underline; }
 .topics b { font: 700 19px/1.4 var(--display); }
-.topics span { color: var(--soft); }
+.topics span { display: block; margin-top: 2px; }
 
 .about, .two { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px clamp(32px, 6vw, 88px); }
 .path { align-self: center; }
@@ -117,13 +120,15 @@ a:hover { text-decoration-thickness: 2px; }
 .links a { display: inline-block; padding: 9px 0; }
 
 @media (max-width: 760px) {
-  .hero, .about, .two, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero, .see, .about, .two, .contact { grid-template-columns: minmax(0, 1fr); }
   .hero img { aspect-ratio: 1; order: -1; object-position: 50% 20%; }
-  .areas section, .topics li { grid-template-columns: minmax(0, 1fr); }
+  .areas section { grid-template-columns: minmax(0, 1fr); }
+  .pic { order: -1; position: sticky; top: 0; padding: 12px 0; background: #fff; }
+  .see canvas { width: min(50vw, 200px); }
   .news.wide li, .rows li, .people section, .year, .courses { grid-template-columns: minmax(0, 1fr); }
   .top nav { gap: 0 18px; }
   .top nav a { padding: 7px 0; }
   .top nav .lang { padding: 3px 10px; }
   .courses { gap: 24px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .topics li { transition: none; } }

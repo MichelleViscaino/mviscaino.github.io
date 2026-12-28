@@ -17,6 +17,7 @@ Página web académica, hecha con Jekyll y GitHub Pages. Cada cambio en `main` s
 | Correo, menú y perfiles | `_config.yml` |
 | Foto | `assets/img/michelle-viscaino.jpg` |
 | Colores y letra | `assets/css/style.css` |
+| Animación de puntos del inicio | `assets/js/points.js` |
 
 Para agregar una noticia o un artículo, copia un bloque existente al inicio de la lista y cambia el texto. Respeta los espacios al inicio de cada línea.
 
