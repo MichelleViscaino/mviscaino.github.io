@@ -31,3 +31,7 @@ La página está en inglés por defecto y en español en `/es/`. En los archivos
 bundle install
 bundle exec jekyll serve
 ```
+
+## Dominio
+
+El archivo `CNAME` conecta la página con www.michelleviscaino.com. No lo borres ni lo cambies.
